@@ -1,0 +1,21 @@
+/* Arcanista Studio — dark academic minimalista. Sem fontes nem scripts de fora: a página não chama nenhum outro site. */
+:root { --preto: #0B0B0C; --papel: #F5F1E8; --ouro: #C9A54C; --cinza: #A59F92; }
+* { box-sizing: border-box; }
+html { background: var(--preto); color: var(--papel); }
+body { margin: 0; font: 17px/1.7 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+       -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+main { max-width: 42rem; margin: 0 auto; padding: 4.5rem 1.5rem 3rem; }
+.emblema { display: block; width: 64px; height: 64px; margin: 0 auto 1.25rem; color: var(--ouro); }
+h1 { font-weight: 400; letter-spacing: .32em; text-align: center; font-size: 1.9rem; margin: 0; padding-left: .32em; }
+.sub { text-align: center; letter-spacing: .4em; font-size: .78rem; color: var(--ouro); margin: .4rem 0 3rem; padding-left: .4em; }
+h2 { font-weight: 400; font-size: 1.2rem; color: var(--ouro); letter-spacing: .04em; margin: 2.6rem 0 .6rem; }
+h3 { font-weight: 400; font-size: 1.02rem; margin: 1.6rem 0 .3rem; }
+p, li { color: var(--papel); }
+.leve { color: var(--cinza); font-size: .92rem; }
+ul { padding-left: 1.2rem; }
+li { margin: .3rem 0; }
+a { color: var(--ouro); text-decoration: none; border-bottom: 1px solid rgba(201,165,76,.35); transition: border-color .2s; }
+a:hover, a:focus-visible { border-color: var(--ouro); }
+hr { border: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(201,165,76,.5), transparent); margin: 3rem 0; }
+footer { text-align: center; font-size: .85rem; color: var(--cinza); padding: 0 1.5rem 3rem; }
+footer a { margin: 0 .6rem; }

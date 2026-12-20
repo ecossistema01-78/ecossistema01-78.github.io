@@ -1,0 +1,9 @@
+# tudo fica de fora, menos o que a página precisa
+*
+!.gitignore
+!README.md
+!*.html
+!*.css
+!*.png
+!*.svg
+!*.ico

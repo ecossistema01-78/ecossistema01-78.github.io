@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Política de Privacidade · Arcanista Studio</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+<svg class="emblema" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M20 22l4-8 4 5 4-8 4 8 4-5 4 8z"/><path d="M32 24c-4 5-5 8-2 12 1-3 2-4 4-5 1 3 3 4 2 7 4-3 3-9-4-14z"/><path d="M10 44c8-3 15-3 22 1 7-4 14-4 22-1v10c-8-3-15-3-22 1-7-4-14-4-22-1z"/><path d="M32 45v10"/></svg>
+<h1>ARCANISTA</h1>
+<p class="sub">POLÍTICA DE PRIVACIDADE</p>
+<p class="leve">Em vigor desde 20 de dezembro de 2026.</p>
+
+<p>Esta política explica que dados o <strong>Arcanista Studio</strong> (“o app”) usa, como usa e como você controla isso. O app é uma ferramenta pessoal que roda só no computador do próprio dono. Não existe servidor, conta ou banco de dados do Arcanista Studio na internet.</p>
+
+<h2>1. Serviços da API do YouTube</h2>
+<p>O app usa os <strong>Serviços da API do YouTube</strong> pra publicar vídeos. Ao usar o app, você concorda com os <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a>. Os dados tratados pelo Google seguem a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+
+<h2>2. Que dados do Google o app acessa</h2>
+<p>Uma única permissão: <strong><code>https://www.googleapis.com/auth/youtube.upload</code></strong> (“Gerenciar seus vídeos do YouTube”: enviar vídeos). Com ela, o app:</p>
+<ul>
+  <li>envia ao seu canal os vídeos que ele mesmo preparou, com título, descrição, tags e capa;</li>
+  <li>recebe de volta do YouTube o identificador e os dados do vídeo enviado, incluindo o identificador e o nome do canal, só pra confirmar que o envio deu certo e foi pro canal certo. O app guarda apenas o identificador do vídeo; o identificador e o nome do canal não são guardados.</li>
+</ul>
+<p>O app <strong>não</strong> lê seus e-mails, contatos, histórico, inscrições, comentários, estatísticas nem qualquer outro dado da sua conta, e não apaga nem altera vídeos que já estão no canal.</p>
+
+<h2>3. Como os dados são usados</h2>
+<p>Só pra publicar os cortes no seu próprio canal, no horário da agenda que você configurou. Os dados nunca são usados pra publicidade, venda, perfil de usuário ou treino de inteligência artificial.</p>
+<p><strong>Uso limitado:</strong> o uso e a transferência, pelo Arcanista Studio, de informações recebidas das APIs do Google para qualquer outro app seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
+
+<h2>4. Onde os dados ficam</h2>
+<ul>
+  <li><strong>Chave de acesso (token OAuth):</strong> no cofre de senhas do seu próprio sistema operacional (Secret Service / Chaveiro do GNOME), protegido pela senha da sua sessão. Nunca em arquivo de texto e nunca enviada a ninguém além do Google.</li>
+  <li><strong>Identificadores dos vídeos enviados:</strong> no banco de dados local do app, no seu computador, pra não enviar o mesmo vídeo duas vezes.</li>
+  <li><strong>Vídeos, capas e textos:</strong> gerados no seu computador; os vídeos finais são apagados automaticamente alguns dias depois de publicados.</li>
+  <li><strong>Dados das lives usadas como fonte</strong> (que não vêm da sua conta do Google): pra encontrar os melhores momentos, o app guarda no seu computador o chat público da live, com o nome público de quem escreveu cada mensagem. Esses dados ficam só no banco local, não são publicados nem enviados a ninguém, e saem quando você apaga a pasta de dados do app.</li>
+</ul>
+
+<h2>5. Com quem os dados são compartilhados</h2>
+<p>Com ninguém. O único dado seu que sai do computador é o próprio vídeo, com título, descrição, tags e capa, enviado diretamente ao YouTube pela API oficial. O app não tem telemetria, anúncios, rastreadores nem análise de uso.</p>
+<p>O app se conecta só a servidores do YouTube e do Google, com duas exceções que não levam nenhum dado seu: (1) se um modelo de reconhecimento de fala ou de rosto estiver faltando no computador, ele é baixado uma vez de <code>alphacephei.com</code> (Vosk) ou do Google, e conferido por assinatura digital; (2) uma vez por semana, a checagem de segurança envia ao <code>pypi.org</code> apenas a lista de nomes e versões das bibliotecas de programação instaladas, pra saber se alguma tem falha conhecida.</p>
+
+<h2>6. Como cancelar o acesso e o que acontece depois</h2>
+<ul>
+  <li>Cancele o acesso do app à sua conta a qualquer momento em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> (Configurações de segurança do Google). A chave para de valer na hora.</li>
+  <li>Pra apagar a chave do seu computador, remova o item “arcanista-studio” no aplicativo Senhas e Chaves (Chaveiro) do sistema.</li>
+  <li>Os identificadores dos vídeos ficam só no seu computador; apagar a pasta de dados do app apaga todos eles.</li>
+</ul>
+<p><strong>Depois que o acesso é cancelado:</strong> o app para de enviar vídeos na hora, porque o Google deixa de aceitar a chave. Na primeira vez que o app percebe o cancelamento, ele apaga a chave do cofre do sistema. Os identificadores de vídeos obtidos pela API são apagados do banco local em até 7 dias depois do cancelamento. Nada é guardado fora do seu computador, então não há nenhum outro dado pra apagar.</p>
+
+<h2>7. Esta página</h2>
+<p>O conteúdo desta página não usa cookies, scripts, fontes externas nem qualquer rastreamento. Ela é hospedada no GitHub Pages, e o GitHub pode registrar dados técnicos da visita (como o endereço IP) conforme a <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">Declaração de Privacidade do GitHub</a>.</p>
+
+<h2>8. Mudanças e contato</h2>
+<p>Se esta política mudar, a data no topo é atualizada. Dúvidas: <a href="mailto:ecossistema0.1@gmail.com">ecossistema0.1@gmail.com</a>.</p>
+
+<hr>
+<section id="en" lang="en">
+<h2>Privacy Policy (English)</h2>
+<p class="leve">Effective December 20, 2026.</p>
+<p><strong>Arcanista Studio</strong> (“the app”) is a personal desktop tool that runs only on its owner’s computer. There is no Arcanista Studio server, account or online database.</p>
+<h3>YouTube API Services</h3>
+<p>The app uses the YouTube API Services. By using it you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See also the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h3>Data accessed and how it is used</h3>
+<p>The app requests a single scope, <code>https://www.googleapis.com/auth/youtube.upload</code>, used only to upload the videos it prepared (with title, description, tags and thumbnail) to the owner’s own channel. The API returns the uploaded video’s data, including the channel ID and name, used only to confirm the upload went to the right channel; the app stores only the video ID and does not store the channel ID or name. It does not read, change or delete any other account data, and never uses data for advertising, profiling, sale or AI training.</p>
+<h3>Limited Use</h3>
+<p>Arcanista Studio’s use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h3>Storage and sharing</h3>
+<p>The OAuth token is stored in the operating system’s keyring (Secret Service) on the owner’s computer and is never sent anywhere except Google. Uploaded video IDs are stored in the app’s local database. To find highlights, the app also stores locally the public chat of the source live streams, including each author’s public display name; this data is not from your Google account, is never published or sent anywhere, and is removed when the app’s data folder is deleted. No data is shared with anyone; the only user data that leaves the computer is the video itself, with its title, description, tags and thumbnail, sent directly to YouTube. The app has no telemetry, ads or trackers. It connects only to YouTube and Google servers, with two exceptions that carry no user data: (1) if a speech or face recognition model is missing, it is downloaded once from <code>alphacephei.com</code> (Vosk) or Google and verified by checksum; (2) once a week, the security check sends to <code>pypi.org</code> only the names and versions of the installed programming libraries, to look for known vulnerabilities.</p>
+<h3>Revoking access and what happens next</h3>
+<p>Revoke access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Uploads stop immediately, because Google no longer accepts the token. The first time the app detects the revocation, it deletes the token from the system keyring, and video IDs obtained from the API are deleted from the local database within 7 days of the revocation. Nothing is stored outside the owner’s computer. You can also delete the token yourself by removing the “arcanista-studio” entry from the system keyring, and delete all stored IDs by deleting the app’s data folder.</p>
+<h3>This page</h3>
+<p>This page’s content uses no cookies, scripts, external fonts or tracking. It is hosted on GitHub Pages, and GitHub may log technical visit data (such as IP address) under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+<h3>Contact</h3>
+<p><a href="mailto:ecossistema0.1@gmail.com">ecossistema0.1@gmail.com</a></p>
+</section>
+</main>
+<footer><a href="index.html">Início</a><a href="privacidade.html">Privacidade</a><a href="https://www.youtube.com/t/terms">Termos do YouTube</a></footer>
+</body>
+</html>
